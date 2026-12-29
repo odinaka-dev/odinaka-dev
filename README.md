@@ -97,6 +97,7 @@ Beyond code, I'm passionate about collaborative problem-solving and actively see
 | [GridEat](https://www.grideats.com) | Grideat is a food delivery platform that connects campus vendors, students and student delivery agents. | Nextjs, React, Chakra UI, TanStack Query | Live |
 | [Finote](https://finote.app) | fInote is a record mobile application project I built to record loans, income, expenses, budgets and the likes | ReactNative, React, Chakra UI, TanStack Query | Live |
 | [octopus mfb]() | Currently working on building a fintech application for an MFB organization, with features like transfer, loan, deposits and all mobile banking features | React, Chakra UI, TanStack Query | Live |
+| [wayvepay mfb](https://wayvemfb.com/) | Currently working on building a fintech application for an MFB organization, with features like transfer, loan, savings, cards payment features, deposits and all mobile banking features | ReactNative, Typescript, TanStack Query | Live |
 
 ---
 
